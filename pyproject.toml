@@ -1,0 +1,10 @@
+[project]
+name = "multi-tenant-secure-ai-knowledge-assistant"
+version = "1.0.0"
+description = "Multi-Tenant Secure AI Knowledge Assistant with FastAPI, PostgreSQL, pgvector, JWT, 3-level RBAC, and Row-Level Security (RLS)"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-v"

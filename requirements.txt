@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+alembic
+psycopg[binary]
+pgvector
+pydantic-settings
+python-dotenv
+python-multipart
+PyJWT
+pwdlib[argon2]
+sentence-transformers
+groq
+email-validator
+slowapi
+httpx
+pytest

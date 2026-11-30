@@ -1,0 +1,1162 @@
+{
+  "tenants": [
+    {
+      "name": "Acme FinTech Corp",
+      "slug": "acme-fintech",
+      "users": [
+        {
+          "full_name": "Alice Vance",
+          "role": "admin",
+          "email": "admin@acme-fintech.com",
+          "password_env": "SEED_ACME_ADMIN_PASSWORD"
+        },
+        {
+          "full_name": "Marcus Chen",
+          "role": "manager",
+          "email": "manager@acme-fintech.com",
+          "password_env": "SEED_ACME_MANAGER_PASSWORD"
+        },
+        {
+          "full_name": "Priya Nair",
+          "role": "employee",
+          "email": "employee@acme-fintech.com",
+          "password_env": "SEED_ACME_EMPLOYEE_PASSWORD"
+        }
+      ],
+      "documents": [
+        {
+          "title": "Employee Onboarding Guide",
+          "category": "hr",
+          "access_level": 1,
+          "allowed_roles": [
+            "employee",
+            "manager",
+            "admin"
+          ],
+          "content": "Employee Onboarding Guide (Acme FinTech Corp - Hr). Welcome to Acme FinTech Corp. New hires complete hardware setup, SSO enrollment, and mandatory security awareness training during week one using the AcmePay internal portal. This policy and operational record applies specifically to Acme FinTech Corp (payments and treasury infrastructure) and its AcmePay Settlement Engine platform. Access classification is Level 1 (employee minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Remote and Hybrid Work Policy",
+          "category": "hr",
+          "access_level": 1,
+          "allowed_roles": [
+            "employee",
+            "manager",
+            "admin"
+          ],
+          "content": "Remote and Hybrid Work Policy (Acme FinTech Corp - Hr). Acme FinTech Corp supports hybrid schedules with core collaboration hours between 10:00 and 15:00 local time. Employees must connect via WireGuard VPN when accessing internal dashboards. This policy and operational record applies specifically to Acme FinTech Corp (payments and treasury infrastructure) and its AcmePay Settlement Engine platform. Access classification is Level 1 (employee minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Corporate Expense Reimbursement SOP",
+          "category": "finance",
+          "access_level": 1,
+          "allowed_roles": [
+            "employee",
+            "manager",
+            "admin"
+          ],
+          "content": "Corporate Expense Reimbursement SOP (Acme FinTech Corp - Finance). Standard travel and meal expenses under 150 USD are auto-approved with itemized receipts submitted within 14 days through the internal expense portal. This policy and operational record applies specifically to Acme FinTech Corp (payments and treasury infrastructure) and its AcmePay Settlement Engine platform. Access classification is Level 1 (employee minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Information Security Awareness Handbook",
+          "category": "security",
+          "access_level": 1,
+          "allowed_roles": [
+            "employee",
+            "manager",
+            "admin"
+          ],
+          "content": "Information Security Awareness Handbook (Acme FinTech Corp - Security). Phishing simulations run quarterly across Acme FinTech Corp. Employees must store secrets in the approved password vault and report suspicious emails to security-ops. This policy and operational record applies specifically to Acme FinTech Corp (payments and treasury infrastructure) and its AcmePay Settlement Engine platform. Access classification is Level 1 (employee minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Annual Benefits and Wellness Guide",
+          "category": "hr",
+          "access_level": 1,
+          "allowed_roles": [
+            "employee",
+            "manager",
+            "admin"
+          ],
+          "content": "Annual Benefits and Wellness Guide (Acme FinTech Corp - Hr). Full-time staff receive comprehensive medical coverage, 401k matching up to 5 percent, and an annual 1200 USD wellness and ergonomic stipend. This policy and operational record applies specifically to Acme FinTech Corp (payments and treasury infrastructure) and its AcmePay Settlement Engine platform. Access classification is Level 1 (employee minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Paid Time Off and Leave Guidelines",
+          "category": "hr",
+          "access_level": 1,
+          "allowed_roles": [
+            "employee",
+            "manager",
+            "admin"
+          ],
+          "content": "Paid Time Off and Leave Guidelines (Acme FinTech Corp - Hr). Employees accrue 20 days of paid vacation annually plus 10 public holidays. Requests exceeding five consecutive days require two weeks advance notice. This policy and operational record applies specifically to Acme FinTech Corp (payments and treasury infrastructure) and its AcmePay Settlement Engine platform. Access classification is Level 1 (employee minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Engineering Documentation Standards",
+          "category": "engineering",
+          "access_level": 1,
+          "allowed_roles": [
+            "employee",
+            "manager",
+            "admin"
+          ],
+          "content": "Engineering Documentation Standards (Acme FinTech Corp - Engineering). All AcmePay services maintain architecture decision records, OpenAPI specifications, and runbooks in version-controlled repositories reviewed before release. This policy and operational record applies specifically to Acme FinTech Corp (payments and treasury infrastructure) and its AcmePay Settlement Engine platform. Access classification is Level 1 (employee minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "IT Service Desk Escalation Guide",
+          "category": "it",
+          "access_level": 1,
+          "allowed_roles": [
+            "employee",
+            "manager",
+            "admin"
+          ],
+          "content": "IT Service Desk Escalation Guide (Acme FinTech Corp - It). Laptop provisioning, Okta MFA resets, and software license requests are tracked via ServiceDesk tickets with a four-hour SLA for P2 issues. This policy and operational record applies specifically to Acme FinTech Corp (payments and treasury infrastructure) and its AcmePay Settlement Engine platform. Access classification is Level 1 (employee minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Workplace Code of Conduct",
+          "category": "compliance",
+          "access_level": 1,
+          "allowed_roles": [
+            "employee",
+            "manager",
+            "admin"
+          ],
+          "content": "Workplace Code of Conduct (Acme FinTech Corp - Compliance). Acme FinTech Corp enforces zero tolerance for harassment, conflicts of interest, or unauthorized disclosure of customer payment metadata. This policy and operational record applies specifically to Acme FinTech Corp (payments and treasury infrastructure) and its AcmePay Settlement Engine platform. Access classification is Level 1 (employee minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Office Physical Security and Badge Policy",
+          "category": "security",
+          "access_level": 1,
+          "allowed_roles": [
+            "employee",
+            "manager",
+            "admin"
+          ],
+          "content": "Office Physical Security and Badge Policy (Acme FinTech Corp - Security). Visitor badges expire daily at 19:00 and require continuous employee escort inside server and operations floors. This policy and operational record applies specifically to Acme FinTech Corp (payments and treasury infrastructure) and its AcmePay Settlement Engine platform. Access classification is Level 1 (employee minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Business Travel Booking Policy",
+          "category": "operations",
+          "access_level": 1,
+          "allowed_roles": [
+            "employee",
+            "manager",
+            "admin"
+          ],
+          "content": "Business Travel Booking Policy (Acme FinTech Corp - Operations). Flights under six hours must be booked in economy class at least 14 days ahead unless approved by a department manager. This policy and operational record applies specifically to Acme FinTech Corp (payments and treasury infrastructure) and its AcmePay Settlement Engine platform. Access classification is Level 1 (employee minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Learning and Certification Stipend Policy",
+          "category": "hr",
+          "access_level": 1,
+          "allowed_roles": [
+            "employee",
+            "manager",
+            "admin"
+          ],
+          "content": "Learning and Certification Stipend Policy (Acme FinTech Corp - Hr). Employees receive 2000 USD per year for cloud certifications, security courses, and technical conferences aligned with career goals. This policy and operational record applies specifically to Acme FinTech Corp (payments and treasury infrastructure) and its AcmePay Settlement Engine platform. Access classification is Level 1 (employee minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Q1 Payment Volume and Revenue Review",
+          "category": "finance",
+          "access_level": 2,
+          "allowed_roles": [
+            "manager",
+            "admin"
+          ],
+          "content": "Q1 Payment Volume and Revenue Review (Acme FinTech Corp - Finance). Acme FinTech Corp processed 4.8 billion USD in Q1 settlement volume, driving net revenue growth of 18.4 percent year-over-year across enterprise merchants. This policy and operational record applies specifically to Acme FinTech Corp (payments and treasury infrastructure) and its AcmePay Settlement Engine platform. Access classification is Level 2 (manager minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Q2 Merchant Margin and Take-Rate Analysis",
+          "category": "finance",
+          "access_level": 2,
+          "allowed_roles": [
+            "manager",
+            "admin"
+          ],
+          "content": "Q2 Merchant Margin and Take-Rate Analysis (Acme FinTech Corp - Finance). Gross take-rate improved to 42 basis points in Q2 following automated ACH batch routing optimizations across Tier-1 retail accounts. This policy and operational record applies specifically to Acme FinTech Corp (payments and treasury infrastructure) and its AcmePay Settlement Engine platform. Access classification is Level 2 (manager minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Q3 Departmental Hiring and Budget Forecast",
+          "category": "finance",
+          "access_level": 2,
+          "allowed_roles": [
+            "manager",
+            "admin"
+          ],
+          "content": "Q3 Departmental Hiring and Budget Forecast (Acme FinTech Corp - Finance). Department heads are allocated 14 incremental engineering and risk-ops headcount slots for Q3 with a 6.2 million USD operating budget cap. This policy and operational record applies specifically to Acme FinTech Corp (payments and treasury infrastructure) and its AcmePay Settlement Engine platform. Access classification is Level 2 (manager minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Q4 Fraud Loss Ratio and Chargeback Report",
+          "category": "risk",
+          "access_level": 2,
+          "allowed_roles": [
+            "manager",
+            "admin"
+          ],
+          "content": "Q4 Fraud Loss Ratio and Chargeback Report (Acme FinTech Corp - Risk). Real-time ML velocity scoring reduced AcmePay card-not-present fraud losses to 0.04 percent of gross volume during Q4. This policy and operational record applies specifically to Acme FinTech Corp (payments and treasury infrastructure) and its AcmePay Settlement Engine platform. Access classification is Level 2 (manager minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Merchant Risk Scoring Playbook",
+          "category": "risk",
+          "access_level": 2,
+          "allowed_roles": [
+            "manager",
+            "admin"
+          ],
+          "content": "Merchant Risk Scoring Playbook (Acme FinTech Corp - Risk). High-risk merchant onboarding triggers enhanced KYB verification, rolling reserve requirements of 10 percent, and weekly transaction velocity audits. This policy and operational record applies specifically to Acme FinTech Corp (payments and treasury infrastructure) and its AcmePay Settlement Engine platform. Access classification is Level 2 (manager minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Payment Gateway SLA Performance Summary",
+          "category": "engineering",
+          "access_level": 2,
+          "allowed_roles": [
+            "manager",
+            "admin"
+          ],
+          "content": "Payment Gateway SLA Performance Summary (Acme FinTech Corp - Engineering). AcmePay Settlement Engine maintained 99.985 percent API uptime in the trailing 90 days with p99 authorization latency of 112 milliseconds. This policy and operational record applies specifically to Acme FinTech Corp (payments and treasury infrastructure) and its AcmePay Settlement Engine platform. Access classification is Level 2 (manager minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Enterprise Customer Churn Analysis",
+          "category": "operations",
+          "access_level": 2,
+          "allowed_roles": [
+            "manager",
+            "admin"
+          ],
+          "content": "Enterprise Customer Churn Analysis (Acme FinTech Corp - Operations). Mid-market churn declined from 3.1 percent to 1.9 percent after introducing dedicated technical account managers and automated settlement reconciliation. This policy and operational record applies specifically to Acme FinTech Corp (payments and treasury infrastructure) and its AcmePay Settlement Engine platform. Access classification is Level 2 (manager minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Banking Partner SLA and Fee Schedule",
+          "category": "finance",
+          "access_level": 2,
+          "allowed_roles": [
+            "manager",
+            "admin"
+          ],
+          "content": "Banking Partner SLA and Fee Schedule (Acme FinTech Corp - Finance). Primary sponsor bank wire settlement cutoffs occur at 16:30 EST; negotiated interchange pass-through fees dropped by 3 bps. This policy and operational record applies specifically to Acme FinTech Corp (payments and treasury infrastructure) and its AcmePay Settlement Engine platform. Access classification is Level 2 (manager minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Incident Postmortem INC-412 Webhook Delays",
+          "category": "engineering",
+          "access_level": 2,
+          "allowed_roles": [
+            "manager",
+            "admin"
+          ],
+          "content": "Incident Postmortem INC-412 Webhook Delays (Acme FinTech Corp - Engineering). Queue consumer backpressure during peak payroll batching caused a 19-minute webhook delay; partitioned Kafka consumers resolved the bottleneck. This policy and operational record applies specifically to Acme FinTech Corp (payments and treasury infrastructure) and its AcmePay Settlement Engine platform. Access classification is Level 2 (manager minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "SOC2 Control Readiness Review",
+          "category": "compliance",
+          "access_level": 2,
+          "allowed_roles": [
+            "manager",
+            "admin"
+          ],
+          "content": "SOC2 Control Readiness Review (Acme FinTech Corp - Compliance). Pre-audit sampling across 48 change-management tickets confirmed 100 percent peer-review signoff and automated CI security scanning. This policy and operational record applies specifically to Acme FinTech Corp (payments and treasury infrastructure) and its AcmePay Settlement Engine platform. Access classification is Level 2 (manager minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Support Escalation Matrix for Tier-1 Accounts",
+          "category": "operations",
+          "access_level": 2,
+          "allowed_roles": [
+            "manager",
+            "admin"
+          ],
+          "content": "Support Escalation Matrix for Tier-1 Accounts (Acme FinTech Corp - Operations). Severity-1 settlement outages page the on-call payments SRE within 5 minutes and notify the VP of Operations at 15 minutes. This policy and operational record applies specifically to Acme FinTech Corp (payments and treasury infrastructure) and its AcmePay Settlement Engine platform. Access classification is Level 2 (manager minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "H2 Product Roadmap and API Deprecations",
+          "category": "product",
+          "access_level": 2,
+          "allowed_roles": [
+            "manager",
+            "admin"
+          ],
+          "content": "H2 Product Roadmap and API Deprecations (Acme FinTech Corp - Product). Legacy v1 settlement endpoints retire in November; merchants are migrating to v3 idempotent webhooks and instant payout rails. This policy and operational record applies specifically to Acme FinTech Corp (payments and treasury infrastructure) and its AcmePay Settlement Engine platform. Access classification is Level 2 (manager minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Board of Directors Q4 Confidential Deck",
+          "category": "executive",
+          "access_level": 3,
+          "allowed_roles": [
+            "admin"
+          ],
+          "content": "Board of Directors Q4 Confidential Deck (Acme FinTech Corp - Executive). Restricted Board Briefing: Acme FinTech Corp achieved 44 million USD ARR, 78 percent gross margin, and 18 months of cash runway prior to Series C. This policy and operational record applies specifically to Acme FinTech Corp (payments and treasury infrastructure) and its AcmePay Settlement Engine platform. Access classification is Level 3 (admin minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Series C Valuation and Term Sheet Memo",
+          "category": "executive",
+          "access_level": 3,
+          "allowed_roles": [
+            "admin"
+          ],
+          "content": "Series C Valuation and Term Sheet Memo (Acme FinTech Corp - Executive). Lead institutional investors proposed a 480 million USD pre-money valuation contingent on closing European EMI licensing in Q1. This policy and operational record applies specifically to Acme FinTech Corp (payments and treasury infrastructure) and its AcmePay Settlement Engine platform. Access classification is Level 3 (admin minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Executive Compensation and Equity Pool Review",
+          "category": "executive",
+          "access_level": 3,
+          "allowed_roles": [
+            "admin"
+          ],
+          "content": "Executive Compensation and Equity Pool Review (Acme FinTech Corp - Executive). Compensation committee approved a 1.5 percent refresh option pool for VP and C-suite retention tied to four-year milestones. This policy and operational record applies specifically to Acme FinTech Corp (payments and treasury infrastructure) and its AcmePay Settlement Engine platform. Access classification is Level 3 (admin minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "SOC2 Type II Penetration Test Findings",
+          "category": "security",
+          "access_level": 3,
+          "allowed_roles": [
+            "admin"
+          ],
+          "content": "SOC2 Type II Penetration Test Findings (Acme FinTech Corp - Security). External red-team assessment identified two medium-severity SSRF bypasses in staging webhook validators; patches deployed and verified. This policy and operational record applies specifically to Acme FinTech Corp (payments and treasury infrastructure) and its AcmePay Settlement Engine platform. Access classification is Level 3 (admin minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "PCI-DSS Level 1 HSM Key Rotation Audit",
+          "category": "security",
+          "access_level": 3,
+          "allowed_roles": [
+            "admin"
+          ],
+          "content": "PCI-DSS Level 1 HSM Key Rotation Audit (Acme FinTech Corp - Security). Root tokenization keys stored in FIPS 140-3 Level 3 HSM clusters completed annual dual-custody ceremony rotation without downtime. This policy and operational record applies specifically to Acme FinTech Corp (payments and treasury infrastructure) and its AcmePay Settlement Engine platform. Access classification is Level 3 (admin minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "CISO Annual Threat Intelligence Briefing",
+          "category": "security",
+          "access_level": 3,
+          "allowed_roles": [
+            "admin"
+          ],
+          "content": "CISO Annual Threat Intelligence Briefing (Acme FinTech Corp - Security). State-sponsored credential stuffing campaigns targeting fintech treasury portals increased 3x; hardware FIDO2 keys are now mandatory for admins. This policy and operational record applies specifically to Acme FinTech Corp (payments and treasury infrastructure) and its AcmePay Settlement Engine platform. Access classification is Level 3 (admin minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Project Falcon M&A Acquisition Target Memo",
+          "category": "executive",
+          "access_level": 3,
+          "allowed_roles": [
+            "admin"
+          ],
+          "content": "Project Falcon M&A Acquisition Target Memo (Acme FinTech Corp - Executive). Confidential due diligence on Nordic instant-clearing startup FinBridge indicates 12 million EUR acquisition price and strong SEPA rails. This policy and operational record applies specifically to Acme FinTech Corp (payments and treasury infrastructure) and its AcmePay Settlement Engine platform. Access classification is Level 3 (admin minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Treasury Liquidity Reserve Allocation Strategy",
+          "category": "finance",
+          "access_level": 3,
+          "allowed_roles": [
+            "admin"
+          ],
+          "content": "Treasury Liquidity Reserve Allocation Strategy (Acme FinTech Corp - Finance). Corporate treasury allocated 65 million USD across overnight T-bill ladders and segregated FBO settlement accounts across three Tier-1 banks. This policy and operational record applies specifically to Acme FinTech Corp (payments and treasury infrastructure) and its AcmePay Settlement Engine platform. Access classification is Level 3 (admin minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Regulatory Inquiry Response on Cross-Border FX",
+          "category": "legal",
+          "access_level": 3,
+          "allowed_roles": [
+            "admin"
+          ],
+          "content": "Regulatory Inquiry Response on Cross-Border FX (Acme FinTech Corp - Legal). Outside counsel drafted formal response to state money-transmitter examiners detailing automated OFAC sanctions screening thresholds. This policy and operational record applies specifically to Acme FinTech Corp (payments and treasury infrastructure) and its AcmePay Settlement Engine platform. Access classification is Level 3 (admin minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Zero-Day Vulnerability Response Briefing CVE-2026",
+          "category": "security",
+          "access_level": 3,
+          "allowed_roles": [
+            "admin"
+          ],
+          "content": "Zero-Day Vulnerability Response Briefing CVE-2026 (Acme FinTech Corp - Security). Emergency WAF virtual patching and container rebuilds mitigated remote deserialization exposure across gateway pods within 90 minutes. This policy and operational record applies specifically to Acme FinTech Corp (payments and treasury infrastructure) and its AcmePay Settlement Engine platform. Access classification is Level 3 (admin minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Confidential Legal Settlement Agreement Summary",
+          "category": "legal",
+          "access_level": 3,
+          "allowed_roles": [
+            "admin"
+          ],
+          "content": "Confidential Legal Settlement Agreement Summary (Acme FinTech Corp - Legal). Patent infringement claim with LegacyPay settled out of court for a one-time non-exclusive cross-license fee of 850,000 USD. This policy and operational record applies specifically to Acme FinTech Corp (payments and treasury infrastructure) and its AcmePay Settlement Engine platform. Access classification is Level 3 (admin minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Insider Threat and Privileged Access Audit",
+          "category": "security",
+          "access_level": 3,
+          "allowed_roles": [
+            "admin"
+          ],
+          "content": "Insider Threat and Privileged Access Audit (Acme FinTech Corp - Security). Quarterly privileged session audit verified zero unauthorized production database exports and full PAM session recording coverage. This policy and operational record applies specifically to Acme FinTech Corp (payments and treasury infrastructure) and its AcmePay Settlement Engine platform. Access classification is Level 3 (admin minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        }
+      ]
+    },
+    {
+      "name": "NovaHealth Systems",
+      "slug": "novahealth",
+      "users": [
+        {
+          "full_name": "Dr. Elena Rostova",
+          "role": "admin",
+          "email": "admin@novahealth.com",
+          "password_env": "SEED_NOVA_ADMIN_PASSWORD"
+        },
+        {
+          "full_name": "David Kim",
+          "role": "manager",
+          "email": "manager@novahealth.com",
+          "password_env": "SEED_NOVA_MANAGER_PASSWORD"
+        },
+        {
+          "full_name": "Sofia Alvarez",
+          "role": "employee",
+          "email": "employee@novahealth.com",
+          "password_env": "SEED_NOVA_EMPLOYEE_PASSWORD"
+        }
+      ],
+      "documents": [
+        {
+          "title": "Clinical Staff Onboarding Checklist",
+          "category": "hr",
+          "access_level": 1,
+          "allowed_roles": [
+            "employee",
+            "manager",
+            "admin"
+          ],
+          "content": "Clinical Staff Onboarding Checklist (NovaHealth Systems - Hr). Welcome to NovaHealth Systems. All staff complete HIPAA privacy certification, EHR sandbox training, and badge activation within 72 hours of start date. This policy and operational record applies specifically to NovaHealth Systems (clinical analytics and EHR cloud) and its NovaCare Clinical Platform platform. Access classification is Level 1 (employee minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "HIPAA Privacy Awareness Training Guide",
+          "category": "compliance",
+          "access_level": 1,
+          "allowed_roles": [
+            "employee",
+            "manager",
+            "admin"
+          ],
+          "content": "HIPAA Privacy Awareness Training Guide (NovaHealth Systems - Compliance). Employees must never transmit Protected Health Information over unencrypted email or personal messaging applications under any circumstances. This policy and operational record applies specifically to NovaHealth Systems (clinical analytics and EHR cloud) and its NovaCare Clinical Platform platform. Access classification is Level 1 (employee minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Employee Health and Wellness Benefits",
+          "category": "hr",
+          "access_level": 1,
+          "allowed_roles": [
+            "employee",
+            "manager",
+            "admin"
+          ],
+          "content": "Employee Health and Wellness Benefits (NovaHealth Systems - Hr). NovaHealth Systems provides zero-deductible preventive care, mental health counseling, and continuing medical education allowances. This policy and operational record applies specifically to NovaHealth Systems (clinical analytics and EHR cloud) and its NovaCare Clinical Platform platform. Access classification is Level 1 (employee minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Clinical Helpdesk and Workstation SOP",
+          "category": "it",
+          "access_level": 1,
+          "allowed_roles": [
+            "employee",
+            "manager",
+            "admin"
+          ],
+          "content": "Clinical Helpdesk and Workstation SOP (NovaHealth Systems - It). Clinical workstations auto-lock after 120 seconds of inactivity. Password resets require identity verification through the internal IT portal. This policy and operational record applies specifically to NovaHealth Systems (clinical analytics and EHR cloud) and its NovaCare Clinical Platform platform. Access classification is Level 1 (employee minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Hospital Partner Communication Etiquette",
+          "category": "operations",
+          "access_level": 1,
+          "allowed_roles": [
+            "employee",
+            "manager",
+            "admin"
+          ],
+          "content": "Hospital Partner Communication Etiquette (NovaHealth Systems - Operations). Support staff must verify caller facility codes before discussing scheduled maintenance windows or ticket status updates. This policy and operational record applies specifically to NovaHealth Systems (clinical analytics and EHR cloud) and its NovaCare Clinical Platform platform. Access classification is Level 1 (employee minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Data Retention and Archival Basics",
+          "category": "compliance",
+          "access_level": 1,
+          "allowed_roles": [
+            "employee",
+            "manager",
+            "admin"
+          ],
+          "content": "Data Retention and Archival Basics (NovaHealth Systems - Compliance). General operational documentation is retained for three years while non-PHI product manuals follow standard version control. This policy and operational record applies specifically to NovaHealth Systems (clinical analytics and EHR cloud) and its NovaCare Clinical Platform platform. Access classification is Level 1 (employee minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Remote Clinical Support Schedule Policy",
+          "category": "hr",
+          "access_level": 1,
+          "allowed_roles": [
+            "employee",
+            "manager",
+            "admin"
+          ],
+          "content": "Remote Clinical Support Schedule Policy (NovaHealth Systems - Hr). Support engineers rotate weekend on-call coverage with compensatory time off granted during the following workweek. This policy and operational record applies specifically to NovaHealth Systems (clinical analytics and EHR cloud) and its NovaCare Clinical Platform platform. Access classification is Level 1 (employee minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "NovaCare Platform Release Notes Digest",
+          "category": "product",
+          "access_level": 1,
+          "allowed_roles": [
+            "employee",
+            "manager",
+            "admin"
+          ],
+          "content": "NovaCare Platform Release Notes Digest (NovaHealth Systems - Product). Version 4.6 introduces faster lab order search, dark-mode charting templates, and keyboard shortcuts for triage nurses. This policy and operational record applies specifically to NovaHealth Systems (clinical analytics and EHR cloud) and its NovaCare Clinical Platform platform. Access classification is Level 1 (employee minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Clean Desk and Device Encryption Standard",
+          "category": "security",
+          "access_level": 1,
+          "allowed_roles": [
+            "employee",
+            "manager",
+            "admin"
+          ],
+          "content": "Clean Desk and Device Encryption Standard (NovaHealth Systems - Security). All corporate laptops use full-disk BitLocker or FileVault encryption and must be locked inside secure cabinets when unattended. This policy and operational record applies specifically to NovaHealth Systems (clinical analytics and EHR cloud) and its NovaCare Clinical Platform platform. Access classification is Level 1 (employee minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Expense and Conference Travel Guidelines",
+          "category": "finance",
+          "access_level": 1,
+          "allowed_roles": [
+            "employee",
+            "manager",
+            "admin"
+          ],
+          "content": "Expense and Conference Travel Guidelines (NovaHealth Systems - Finance). Medical informatics conference travel requires manager pre-approval and itemized receipts uploaded within ten business days. This policy and operational record applies specifically to NovaHealth Systems (clinical analytics and EHR cloud) and its NovaCare Clinical Platform platform. Access classification is Level 1 (employee minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Patient Support Portal Accessibility Guide",
+          "category": "product",
+          "access_level": 1,
+          "allowed_roles": [
+            "employee",
+            "manager",
+            "admin"
+          ],
+          "content": "Patient Support Portal Accessibility Guide (NovaHealth Systems - Product). NovaCare patient portals comply with WCAG 2.1 AA contrast, screen-reader landmarks, and multilingual discharge instructions. This policy and operational record applies specifically to NovaHealth Systems (clinical analytics and EHR cloud) and its NovaCare Clinical Platform platform. Access classification is Level 1 (employee minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Internal Knowledge Base Authoring Guide",
+          "category": "engineering",
+          "access_level": 1,
+          "allowed_roles": [
+            "employee",
+            "manager",
+            "admin"
+          ],
+          "content": "Internal Knowledge Base Authoring Guide (NovaHealth Systems - Engineering). Clinical engineering guides use plain language, omit any real patient identifiers, and link directly to validated test fixtures. This policy and operational record applies specifically to NovaHealth Systems (clinical analytics and EHR cloud) and its NovaCare Clinical Platform platform. Access classification is Level 1 (employee minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Q1 Hospital Deployment Revenue Report",
+          "category": "finance",
+          "access_level": 2,
+          "allowed_roles": [
+            "manager",
+            "admin"
+          ],
+          "content": "Q1 Hospital Deployment Revenue Report (NovaHealth Systems - Finance). NovaHealth Systems onboarded 14 regional hospital networks in Q1, lifting recurring clinical SaaS revenue by 22 percent. This policy and operational record applies specifically to NovaHealth Systems (clinical analytics and EHR cloud) and its NovaCare Clinical Platform platform. Access classification is Level 2 (manager minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Q2 EHR Integration SLA Metrics",
+          "category": "engineering",
+          "access_level": 2,
+          "allowed_roles": [
+            "manager",
+            "admin"
+          ],
+          "content": "Q2 EHR Integration SLA Metrics (NovaHealth Systems - Engineering). HL7 FHIR R4 ingestion pipelines processed 19 million clinical observations per day with 99.97 percent delivery reliability. This policy and operational record applies specifically to NovaHealth Systems (clinical analytics and EHR cloud) and its NovaCare Clinical Platform platform. Access classification is Level 2 (manager minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Departmental Clinical Ops Staffing Plan",
+          "category": "operations",
+          "access_level": 2,
+          "allowed_roles": [
+            "manager",
+            "admin"
+          ],
+          "content": "Departmental Clinical Ops Staffing Plan (NovaHealth Systems - Operations). Implementation managers are authorized to hire six HL7 integration specialists and four clinical workflow analysts in Q3. This policy and operational record applies specifically to NovaHealth Systems (clinical analytics and EHR cloud) and its NovaCare Clinical Platform platform. Access classification is Level 2 (manager minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Regional Hospital Contract Renewal Summary",
+          "category": "finance",
+          "access_level": 2,
+          "allowed_roles": [
+            "manager",
+            "admin"
+          ],
+          "content": "Regional Hospital Contract Renewal Summary (NovaHealth Systems - Finance). Multi-year enterprise agreements with MetroHealth and Pacific Clinics renewed with a 114 percent net dollar retention rate. This policy and operational record applies specifically to NovaHealth Systems (clinical analytics and EHR cloud) and its NovaCare Clinical Platform platform. Access classification is Level 2 (manager minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Lab Diagnostics Latency Benchmark Report",
+          "category": "engineering",
+          "access_level": 2,
+          "allowed_roles": [
+            "manager",
+            "admin"
+          ],
+          "content": "Lab Diagnostics Latency Benchmark Report (NovaHealth Systems - Engineering). Query optimization on indexed lab panels reduced median EHR chart load time from 840 milliseconds to 210 milliseconds. This policy and operational record applies specifically to NovaHealth Systems (clinical analytics and EHR cloud) and its NovaCare Clinical Platform platform. Access classification is Level 2 (manager minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "HIPAA Security Risk Assessment Summary",
+          "category": "compliance",
+          "access_level": 2,
+          "allowed_roles": [
+            "manager",
+            "admin"
+          ],
+          "content": "HIPAA Security Risk Assessment Summary (NovaHealth Systems - Compliance). Annual departmental risk assessment reviewed audit trail completeness, role provisioning delays, and backup restoration times. This policy and operational record applies specifically to NovaHealth Systems (clinical analytics and EHR cloud) and its NovaCare Clinical Platform platform. Access classification is Level 2 (manager minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Incident Postmortem INC-208 FHIR Sync Lag",
+          "category": "engineering",
+          "access_level": 2,
+          "allowed_roles": [
+            "manager",
+            "admin"
+          ],
+          "content": "Incident Postmortem INC-208 FHIR Sync Lag (NovaHealth Systems - Engineering). A schema validation spike delayed ADT patient transfer events by 11 minutes; dead-letter replay recovered 100 percent of messages. This policy and operational record applies specifically to NovaHealth Systems (clinical analytics and EHR cloud) and its NovaCare Clinical Platform platform. Access classification is Level 2 (manager minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Vendor BAA Compliance Review",
+          "category": "compliance",
+          "access_level": 2,
+          "allowed_roles": [
+            "manager",
+            "admin"
+          ],
+          "content": "Vendor BAA Compliance Review (NovaHealth Systems - Compliance). All 18 third-party infrastructure sub-processors maintain signed Business Associate Agreements and annual SOC2 attestations. This policy and operational record applies specifically to NovaHealth Systems (clinical analytics and EHR cloud) and its NovaCare Clinical Platform platform. Access classification is Level 2 (manager minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Clinical Support SLA Escalation Matrix",
+          "category": "operations",
+          "access_level": 2,
+          "allowed_roles": [
+            "manager",
+            "admin"
+          ],
+          "content": "Clinical Support SLA Escalation Matrix (NovaHealth Systems - Operations). Critical EHR charting outages trigger a 10-minute paging SLA to the clinical SRE lead and hospital account director. This policy and operational record applies specifically to NovaHealth Systems (clinical analytics and EHR cloud) and its NovaCare Clinical Platform platform. Access classification is Level 2 (manager minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Q3 Outpatient Analytics Adoption Report",
+          "category": "product",
+          "access_level": 2,
+          "allowed_roles": [
+            "manager",
+            "admin"
+          ],
+          "content": "Q3 Outpatient Analytics Adoption Report (NovaHealth Systems - Product). Automated readmission risk dashboards are now active across 62 percent of enrolled outpatient clinics. This policy and operational record applies specifically to NovaHealth Systems (clinical analytics and EHR cloud) and its NovaCare Clinical Platform platform. Access classification is Level 2 (manager minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Departmental Budget Variance Analysis",
+          "category": "finance",
+          "access_level": 2,
+          "allowed_roles": [
+            "manager",
+            "admin"
+          ],
+          "content": "Departmental Budget Variance Analysis (NovaHealth Systems - Finance). Cloud compute spend ran 7 percent below forecast after migrating batch genomics ETL workloads to spot compute pools. This policy and operational record applies specifically to NovaHealth Systems (clinical analytics and EHR cloud) and its NovaCare Clinical Platform platform. Access classification is Level 2 (manager minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Quality Assurance Validation Protocol",
+          "category": "engineering",
+          "access_level": 2,
+          "allowed_roles": [
+            "manager",
+            "admin"
+          ],
+          "content": "Quality Assurance Validation Protocol (NovaHealth Systems - Engineering). Every clinical decision support rule change undergoes retrospective validation against 50,000 de-identified synthetic encounters. This policy and operational record applies specifically to NovaHealth Systems (clinical analytics and EHR cloud) and its NovaCare Clinical Platform platform. Access classification is Level 2 (manager minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Board Clinical Risk and Growth Briefing",
+          "category": "executive",
+          "access_level": 3,
+          "allowed_roles": [
+            "admin"
+          ],
+          "content": "Board Clinical Risk and Growth Briefing (NovaHealth Systems - Executive). Restricted Board Memo: NovaHealth Systems reached 31 million USD ARR with zero reportable PHI breaches across 42 hospital systems. This policy and operational record applies specifically to NovaHealth Systems (clinical analytics and EHR cloud) and its NovaCare Clinical Platform platform. Access classification is Level 3 (admin minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "PHI Encryption Key Management Policy",
+          "category": "security",
+          "access_level": 3,
+          "allowed_roles": [
+            "admin"
+          ],
+          "content": "PHI Encryption Key Management Policy (NovaHealth Systems - Security). Tenant-isolated KMS customer-managed keys encrypt all clinical blobs at rest; key compromise triggers automated 15-minute revocation. This policy and operational record applies specifically to NovaHealth Systems (clinical analytics and EHR cloud) and its NovaCare Clinical Platform platform. Access classification is Level 3 (admin minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Confidential Breach Response Tabletop Report",
+          "category": "security",
+          "access_level": 3,
+          "allowed_roles": [
+            "admin"
+          ],
+          "content": "Confidential Breach Response Tabletop Report (NovaHealth Systems - Security). Simulated ransomware exercise validated isolated backup restoration within 45 minutes and regulatory 60-day notification templates. This policy and operational record applies specifically to NovaHealth Systems (clinical analytics and EHR cloud) and its NovaCare Clinical Platform platform. Access classification is Level 3 (admin minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "FDA 510k SaMD Regulatory Filing Strategy",
+          "category": "legal",
+          "access_level": 3,
+          "allowed_roles": [
+            "admin"
+          ],
+          "content": "FDA 510k SaMD Regulatory Filing Strategy (NovaHealth Systems - Legal). Confidential regulatory roadmap outlines clinical trial endpoints for AI sepsis early-warning module submission. This policy and operational record applies specifically to NovaHealth Systems (clinical analytics and EHR cloud) and its NovaCare Clinical Platform platform. Access classification is Level 3 (admin minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Executive Acquisition Evaluation CareMetrics",
+          "category": "executive",
+          "access_level": 3,
+          "allowed_roles": [
+            "admin"
+          ],
+          "content": "Executive Acquisition Evaluation CareMetrics (NovaHealth Systems - Executive). Strategic M&A memo assesses CareMetrics payer analytics platform at 28 million USD enterprise value with 4.2 million USD EBITDA. This policy and operational record applies specifically to NovaHealth Systems (clinical analytics and EHR cloud) and its NovaCare Clinical Platform platform. Access classification is Level 3 (admin minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Hospital Malpractice Liability Indemnity Review",
+          "category": "legal",
+          "access_level": 3,
+          "allowed_roles": [
+            "admin"
+          ],
+          "content": "Hospital Malpractice Liability Indemnity Review (NovaHealth Systems - Legal). General counsel negotiated capped contractual liability limits of 2x annual fees in master clinical SaaS agreements. This policy and operational record applies specifically to NovaHealth Systems (clinical analytics and EHR cloud) and its NovaCare Clinical Platform platform. Access classification is Level 3 (admin minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "CISO Zero-Trust Clinical Network Audit",
+          "category": "security",
+          "access_level": 3,
+          "allowed_roles": [
+            "admin"
+          ],
+          "content": "CISO Zero-Trust Clinical Network Audit (NovaHealth Systems - Security). Penetration test of clinical API gateways confirmed mutual TLS enforcement and strict RBAC enforcement across tenant schemas. This policy and operational record applies specifically to NovaHealth Systems (clinical analytics and EHR cloud) and its NovaCare Clinical Platform platform. Access classification is Level 3 (admin minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Executive Compensation and Bonus Structure",
+          "category": "executive",
+          "access_level": 3,
+          "allowed_roles": [
+            "admin"
+          ],
+          "content": "Executive Compensation and Bonus Structure (NovaHealth Systems - Executive). Board compensation committee tied 40 percent of executive bonuses to hospital uptime SLA and HIPAA audit zero-finding targets. This policy and operational record applies specifically to NovaHealth Systems (clinical analytics and EHR cloud) and its NovaCare Clinical Platform platform. Access classification is Level 3 (admin minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Restricted Genomic Pipeline Access Control Policy",
+          "category": "security",
+          "access_level": 3,
+          "allowed_roles": [
+            "admin"
+          ],
+          "content": "Restricted Genomic Pipeline Access Control Policy (NovaHealth Systems - Security). Raw genomic sequencing artifacts require dual-admin approval and hardware token authentication before export. This policy and operational record applies specifically to NovaHealth Systems (clinical analytics and EHR cloud) and its NovaCare Clinical Platform platform. Access classification is Level 3 (admin minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Strategic Payer Partnership Term Sheet",
+          "category": "executive",
+          "access_level": 3,
+          "allowed_roles": [
+            "admin"
+          ],
+          "content": "Strategic Payer Partnership Term Sheet (NovaHealth Systems - Executive). Confidential draft partnership with NationalCare Payer covers shared value-based care outcomes incentives across 1.2 million lives. This policy and operational record applies specifically to NovaHealth Systems (clinical analytics and EHR cloud) and its NovaCare Clinical Platform platform. Access classification is Level 3 (admin minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Internal Whistleblower Investigation Summary",
+          "category": "legal",
+          "access_level": 3,
+          "allowed_roles": [
+            "admin"
+          ],
+          "content": "Internal Whistleblower Investigation Summary (NovaHealth Systems - Legal). Ethics committee concluded independent review of vendor procurement bid with no evidence of policy violation. This policy and operational record applies specifically to NovaHealth Systems (clinical analytics and EHR cloud) and its NovaCare Clinical Platform platform. Access classification is Level 3 (admin minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Disaster Recovery Multi-Region Failover Audit",
+          "category": "security",
+          "access_level": 3,
+          "allowed_roles": [
+            "admin"
+          ],
+          "content": "Disaster Recovery Multi-Region Failover Audit (NovaHealth Systems - Security). Live regional database failover drill achieved RPO of 8 seconds and RTO of 3 minutes under simulated region loss. This policy and operational record applies specifically to NovaHealth Systems (clinical analytics and EHR cloud) and its NovaCare Clinical Platform platform. Access classification is Level 3 (admin minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        }
+      ]
+    },
+    {
+      "name": "Vertex Cloud Platforms",
+      "slug": "vertex-cloud",
+      "users": [
+        {
+          "full_name": "Liam OConnor",
+          "role": "admin",
+          "email": "admin@vertex-cloud.com",
+          "password_env": "SEED_VERTEX_ADMIN_PASSWORD"
+        },
+        {
+          "full_name": "Hannah Brooks",
+          "role": "manager",
+          "email": "manager@vertex-cloud.com",
+          "password_env": "SEED_VERTEX_MANAGER_PASSWORD"
+        },
+        {
+          "full_name": "Noah Patel",
+          "role": "employee",
+          "email": "employee@vertex-cloud.com",
+          "password_env": "SEED_VERTEX_EMPLOYEE_PASSWORD"
+        }
+      ],
+      "documents": [
+        {
+          "title": "Cloud Engineering Onboarding Guide",
+          "category": "hr",
+          "access_level": 1,
+          "allowed_roles": [
+            "employee",
+            "manager",
+            "admin"
+          ],
+          "content": "Cloud Engineering Onboarding Guide (Vertex Cloud Platforms - Hr). New engineers at Vertex Cloud Platforms set up local Kubernetes dev clusters, hardware security keys, and CI access during week one. This policy and operational record applies specifically to Vertex Cloud Platforms (distributed cloud and DevOps infrastructure) and its VertexMesh Control Plane platform. Access classification is Level 1 (employee minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Acceptable Use and Cloud Sandbox Policy",
+          "category": "security",
+          "access_level": 1,
+          "allowed_roles": [
+            "employee",
+            "manager",
+            "admin"
+          ],
+          "content": "Acceptable Use and Cloud Sandbox Policy (Vertex Cloud Platforms - Security). Development sandboxes auto-terminate idle GPU instances after 4 hours and must never contain production customer secrets. This policy and operational record applies specifically to Vertex Cloud Platforms (distributed cloud and DevOps infrastructure) and its VertexMesh Control Plane platform. Access classification is Level 1 (employee minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Employee Benefits and Equity FAQ",
+          "category": "hr",
+          "access_level": 1,
+          "allowed_roles": [
+            "employee",
+            "manager",
+            "admin"
+          ],
+          "content": "Employee Benefits and Equity FAQ (Vertex Cloud Platforms - Hr). Vertex Cloud Platforms offers 100 percent medical premiums, flexible PTO, and quarterly employee stock purchase plan enrollment. This policy and operational record applies specifically to Vertex Cloud Platforms (distributed cloud and DevOps infrastructure) and its VertexMesh Control Plane platform. Access classification is Level 1 (employee minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Git Workflow and Code Review Standards",
+          "category": "engineering",
+          "access_level": 1,
+          "allowed_roles": [
+            "employee",
+            "manager",
+            "admin"
+          ],
+          "content": "Git Workflow and Code Review Standards (Vertex Cloud Platforms - Engineering). All pull requests require two peer approvals, passing unit tests, and signed commits before merging into main. This policy and operational record applies specifically to Vertex Cloud Platforms (distributed cloud and DevOps infrastructure) and its VertexMesh Control Plane platform. Access classification is Level 1 (employee minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Kubernetes Local Development Handbook",
+          "category": "engineering",
+          "access_level": 1,
+          "allowed_roles": [
+            "employee",
+            "manager",
+            "admin"
+          ],
+          "content": "Kubernetes Local Development Handbook (Vertex Cloud Platforms - Engineering). Engineers use kind and Tilt profiles to test VertexMesh control-plane microservices locally without touching staging clusters. This policy and operational record applies specifically to Vertex Cloud Platforms (distributed cloud and DevOps infrastructure) and its VertexMesh Control Plane platform. Access classification is Level 1 (employee minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "IT Hardware Refresh and Peripheral Policy",
+          "category": "it",
+          "access_level": 1,
+          "allowed_roles": [
+            "employee",
+            "manager",
+            "admin"
+          ],
+          "content": "IT Hardware Refresh and Peripheral Policy (Vertex Cloud Platforms - It). Engineering staff qualify for a workstation upgrade every 36 months and a 600 USD home-office monitor reimbursement. This policy and operational record applies specifically to Vertex Cloud Platforms (distributed cloud and DevOps infrastructure) and its VertexMesh Control Plane platform. Access classification is Level 1 (employee minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "On-Call Rotation Fairness Guidelines",
+          "category": "operations",
+          "access_level": 1,
+          "allowed_roles": [
+            "employee",
+            "manager",
+            "admin"
+          ],
+          "content": "On-Call Rotation Fairness Guidelines (Vertex Cloud Platforms - Operations). Primary on-call shifts run seven days with guaranteed 48-hour recovery windows following high-severity overnight pages. This policy and operational record applies specifically to Vertex Cloud Platforms (distributed cloud and DevOps infrastructure) and its VertexMesh Control Plane platform. Access classification is Level 1 (employee minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "VertexMesh CLI Reference for Beginners",
+          "category": "product",
+          "access_level": 1,
+          "allowed_roles": [
+            "employee",
+            "manager",
+            "admin"
+          ],
+          "content": "VertexMesh CLI Reference for Beginners (Vertex Cloud Platforms - Product). The vertexctl CLI enables developers to inspect deployment health, tail structured logs, and validate YAML manifests. This policy and operational record applies specifically to Vertex Cloud Platforms (distributed cloud and DevOps infrastructure) and its VertexMesh Control Plane platform. Access classification is Level 1 (employee minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Open Source Contribution Policy",
+          "category": "legal",
+          "access_level": 1,
+          "allowed_roles": [
+            "employee",
+            "manager",
+            "admin"
+          ],
+          "content": "Open Source Contribution Policy (Vertex Cloud Platforms - Legal). Employees may contribute bug fixes to approved Apache-2.0 and MIT projects using corporate email after completing lightweight IP review. This policy and operational record applies specifically to Vertex Cloud Platforms (distributed cloud and DevOps infrastructure) and its VertexMesh Control Plane platform. Access classification is Level 1 (employee minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Remote Work Security Checklist",
+          "category": "security",
+          "access_level": 1,
+          "allowed_roles": [
+            "employee",
+            "manager",
+            "admin"
+          ],
+          "content": "Remote Work Security Checklist (Vertex Cloud Platforms - Security). Home routers must run WPA3 or WPA2-AES with automatic OS patching enabled and screen lock timeout set to 5 minutes. This policy and operational record applies specifically to Vertex Cloud Platforms (distributed cloud and DevOps infrastructure) and its VertexMesh Control Plane platform. Access classification is Level 1 (employee minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Expense Reporting for Cloud Training",
+          "category": "finance",
+          "access_level": 1,
+          "allowed_roles": [
+            "employee",
+            "manager",
+            "admin"
+          ],
+          "content": "Expense Reporting for Cloud Training (Vertex Cloud Platforms - Finance). CKA, AWS, and Terraform certification exam fees are reimbursed 100 percent upon passing score submission. This policy and operational record applies specifically to Vertex Cloud Platforms (distributed cloud and DevOps infrastructure) and its VertexMesh Control Plane platform. Access classification is Level 1 (employee minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Internal Tech Talk and RFC Process",
+          "category": "engineering",
+          "access_level": 1,
+          "allowed_roles": [
+            "employee",
+            "manager",
+            "admin"
+          ],
+          "content": "Internal Tech Talk and RFC Process (Vertex Cloud Platforms - Engineering). Major architectural proposals start as two-page RFCs shared in the engineering forum for five business days of async review. This policy and operational record applies specifically to Vertex Cloud Platforms (distributed cloud and DevOps infrastructure) and its VertexMesh Control Plane platform. Access classification is Level 1 (employee minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Q1 Enterprise SaaS ARR and Usage Report",
+          "category": "finance",
+          "access_level": 2,
+          "allowed_roles": [
+            "manager",
+            "admin"
+          ],
+          "content": "Q1 Enterprise SaaS ARR and Usage Report (Vertex Cloud Platforms - Finance). Vertex Cloud Platforms grew net new ARR by 27 percent in Q1, driven by multi-region Kubernetes control-plane subscriptions. This policy and operational record applies specifically to Vertex Cloud Platforms (distributed cloud and DevOps infrastructure) and its VertexMesh Control Plane platform. Access classification is Level 2 (manager minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Q2 Cloud Infrastructure Gross Margin Review",
+          "category": "finance",
+          "access_level": 2,
+          "allowed_roles": [
+            "manager",
+            "admin"
+          ],
+          "content": "Q2 Cloud Infrastructure Gross Margin Review (Vertex Cloud Platforms - Finance). Reserved bare-metal capacity negotiations lifted compute gross margin from 69 percent to 74.5 percent in Q2. This policy and operational record applies specifically to Vertex Cloud Platforms (distributed cloud and DevOps infrastructure) and its VertexMesh Control Plane platform. Access classification is Level 2 (manager minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Enterprise SLA Uptime and Reliability Report",
+          "category": "engineering",
+          "access_level": 2,
+          "allowed_roles": [
+            "manager",
+            "admin"
+          ],
+          "content": "Enterprise SLA Uptime and Reliability Report (Vertex Cloud Platforms - Engineering). VertexMesh Control Plane delivered 99.992 percent availability across US-East, EU-Central, and AP-South regions. This policy and operational record applies specifically to Vertex Cloud Platforms (distributed cloud and DevOps infrastructure) and its VertexMesh Control Plane platform. Access classification is Level 2 (manager minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Regional Outage Postmortem INC-719 BGP Flap",
+          "category": "engineering",
+          "access_level": 2,
+          "allowed_roles": [
+            "manager",
+            "admin"
+          ],
+          "content": "Regional Outage Postmortem INC-719 BGP Flap (Vertex Cloud Platforms - Engineering). Upstream transit BGP route leak caused 7 minutes of elevated packet loss in EU-Central; automated traffic drain mitigated impact. This policy and operational record applies specifically to Vertex Cloud Platforms (distributed cloud and DevOps infrastructure) and its VertexMesh Control Plane platform. Access classification is Level 2 (manager minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Departmental Cloud Operations Hiring Plan",
+          "category": "operations",
+          "access_level": 2,
+          "allowed_roles": [
+            "manager",
+            "admin"
+          ],
+          "content": "Departmental Cloud Operations Hiring Plan (Vertex Cloud Platforms - Operations). Platform engineering managers received approval for eight distributed systems engineers and three reliability architects. This policy and operational record applies specifically to Vertex Cloud Platforms (distributed cloud and DevOps infrastructure) and its VertexMesh Control Plane platform. Access classification is Level 2 (manager minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Enterprise Customer Renewal Risk Tracker",
+          "category": "operations",
+          "access_level": 2,
+          "allowed_roles": [
+            "manager",
+            "admin"
+          ],
+          "content": "Enterprise Customer Renewal Risk Tracker (Vertex Cloud Platforms - Operations). Three strategic accounts requested dedicated single-tenant control plane isolation ahead of annual contract renewal. This policy and operational record applies specifically to Vertex Cloud Platforms (distributed cloud and DevOps infrastructure) and its VertexMesh Control Plane platform. Access classification is Level 2 (manager minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "GPU Cluster Utilization and Capacity Forecast",
+          "category": "engineering",
+          "access_level": 2,
+          "allowed_roles": [
+            "manager",
+            "admin"
+          ],
+          "content": "GPU Cluster Utilization and Capacity Forecast (Vertex Cloud Platforms - Engineering). Inference autoscaling packed 82 percent average GPU utilization during peak daytime workloads without queuing delays. This policy and operational record applies specifically to Vertex Cloud Platforms (distributed cloud and DevOps infrastructure) and its VertexMesh Control Plane platform. Access classification is Level 2 (manager minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "SOC2 Infrastructure Change Control Audit",
+          "category": "compliance",
+          "access_level": 2,
+          "allowed_roles": [
+            "manager",
+            "admin"
+          ],
+          "content": "SOC2 Infrastructure Change Control Audit (Vertex Cloud Platforms - Compliance). Automated Terraform plan drift checks ran across 140 production accounts with zero unreviewed privilege escalations. This policy and operational record applies specifically to Vertex Cloud Platforms (distributed cloud and DevOps infrastructure) and its VertexMesh Control Plane platform. Access classification is Level 2 (manager minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Vendor Transit and Bandwidth Cost Analysis",
+          "category": "finance",
+          "access_level": 2,
+          "allowed_roles": [
+            "manager",
+            "admin"
+          ],
+          "content": "Vendor Transit and Bandwidth Cost Analysis (Vertex Cloud Platforms - Finance). Direct peering agreements in Frankfurt and Virginia cut cross-AZ egress expenses by 310,000 USD per quarter. This policy and operational record applies specifically to Vertex Cloud Platforms (distributed cloud and DevOps infrastructure) and its VertexMesh Control Plane platform. Access classification is Level 2 (manager minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Q3 Zero-Trust Service Mesh Rollout Plan",
+          "category": "engineering",
+          "access_level": 2,
+          "allowed_roles": [
+            "manager",
+            "admin"
+          ],
+          "content": "Q3 Zero-Trust Service Mesh Rollout Plan (Vertex Cloud Platforms - Engineering). Departmental rollout enables SPIFFE mTLS workloads across all staging and production namespaces by end of Q3. This policy and operational record applies specifically to Vertex Cloud Platforms (distributed cloud and DevOps infrastructure) and its VertexMesh Control Plane platform. Access classification is Level 2 (manager minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Customer Support Tier-2 Escalation Runbook",
+          "category": "operations",
+          "access_level": 2,
+          "allowed_roles": [
+            "manager",
+            "admin"
+          ],
+          "content": "Customer Support Tier-2 Escalation Runbook (Vertex Cloud Platforms - Operations). Control-plane etcd quorum degradation alerts route directly to the storage reliability rotation with 5-minute ACK SLA. This policy and operational record applies specifically to Vertex Cloud Platforms (distributed cloud and DevOps infrastructure) and its VertexMesh Control Plane platform. Access classification is Level 2 (manager minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "H2 Multi-Tenant Scheduler Roadmap",
+          "category": "product",
+          "access_level": 2,
+          "allowed_roles": [
+            "manager",
+            "admin"
+          ],
+          "content": "H2 Multi-Tenant Scheduler Roadmap (Vertex Cloud Platforms - Product). Upcoming release adds tenant-aware noisy-neighbor rate limiting and per-namespace burst quotas. This policy and operational record applies specifically to Vertex Cloud Platforms (distributed cloud and DevOps infrastructure) and its VertexMesh Control Plane platform. Access classification is Level 2 (manager minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Board Strategic Pricing and Margin Model",
+          "category": "executive",
+          "access_level": 3,
+          "allowed_roles": [
+            "admin"
+          ],
+          "content": "Board Strategic Pricing and Margin Model (Vertex Cloud Platforms - Executive). Restricted Board Document: Enterprise tier price increase of 12 percent projected to add 9.4 million USD annual gross profit. This policy and operational record applies specifically to Vertex Cloud Platforms (distributed cloud and DevOps infrastructure) and its VertexMesh Control Plane platform. Access classification is Level 3 (admin minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Zero-Trust IAM Root Architecture Blueprint",
+          "category": "security",
+          "access_level": 3,
+          "allowed_roles": [
+            "admin"
+          ],
+          "content": "Zero-Trust IAM Root Architecture Blueprint (Vertex Cloud Platforms - Security). Confidential architecture restricts production root break-glass credentials to hardware-backed quorum approval with 15-minute TTL. This policy and operational record applies specifically to Vertex Cloud Platforms (distributed cloud and DevOps infrastructure) and its VertexMesh Control Plane platform. Access classification is Level 3 (admin minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "SOC2 Type II Infrastructure Audit Report",
+          "category": "security",
+          "access_level": 3,
+          "allowed_roles": [
+            "admin"
+          ],
+          "content": "SOC2 Type II Infrastructure Audit Report (Vertex Cloud Platforms - Security). Independent auditors verified zero critical exceptions across access revocation, encryption key rotation, and tenant isolation. This policy and operational record applies specifically to Vertex Cloud Platforms (distributed cloud and DevOps infrastructure) and its VertexMesh Control Plane platform. Access classification is Level 3 (admin minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Confidential Competitor Benchmark and Win-Loss",
+          "category": "executive",
+          "access_level": 3,
+          "allowed_roles": [
+            "admin"
+          ],
+          "content": "Confidential Competitor Benchmark and Win-Loss (Vertex Cloud Platforms - Executive). Internal competitive intelligence shows VertexMesh outperforming LegacyCloud by 38 percent on cold-start pod scheduling. This policy and operational record applies specifically to Vertex Cloud Platforms (distributed cloud and DevOps infrastructure) and its VertexMesh Control Plane platform. Access classification is Level 3 (admin minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Executive Equity Vesting and Retention Plan",
+          "category": "executive",
+          "access_level": 3,
+          "allowed_roles": [
+            "admin"
+          ],
+          "content": "Executive Equity Vesting and Retention Plan (Vertex Cloud Platforms - Executive). Board approved accelerated vesting provisions for executive leadership in the event of strategic change of control. This policy and operational record applies specifically to Vertex Cloud Platforms (distributed cloud and DevOps infrastructure) and its VertexMesh Control Plane platform. Access classification is Level 3 (admin minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Critical Hypervisor Escape Mitigation Advisory",
+          "category": "security",
+          "access_level": 3,
+          "allowed_roles": [
+            "admin"
+          ],
+          "content": "Critical Hypervisor Escape Mitigation Advisory (Vertex Cloud Platforms - Security). Confidential kernel live-patching deployed across all multi-tenant bare-metal worker nodes prior to public CVE disclosure. This policy and operational record applies specifically to Vertex Cloud Platforms (distributed cloud and DevOps infrastructure) and its VertexMesh Control Plane platform. Access classification is Level 3 (admin minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Confidential IP Patent Portfolio Strategy",
+          "category": "legal",
+          "access_level": 3,
+          "allowed_roles": [
+            "admin"
+          ],
+          "content": "Confidential IP Patent Portfolio Strategy (Vertex Cloud Platforms - Legal). Patent counsel filed four continuation claims covering deterministic multi-tenant vector index partitioning. This policy and operational record applies specifically to Vertex Cloud Platforms (distributed cloud and DevOps infrastructure) and its VertexMesh Control Plane platform. Access classification is Level 3 (admin minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Cloud Sovereign Region Compliance Assessment",
+          "category": "legal",
+          "access_level": 3,
+          "allowed_roles": [
+            "admin"
+          ],
+          "content": "Cloud Sovereign Region Compliance Assessment (Vertex Cloud Platforms - Legal). Legal analysis evaluates EU sovereign data residency requirements and local entity staffing obligations. This policy and operational record applies specifically to Vertex Cloud Platforms (distributed cloud and DevOps infrastructure) and its VertexMesh Control Plane platform. Access classification is Level 3 (admin minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "M&A Acquisition Memo StreamLog Observability",
+          "category": "executive",
+          "access_level": 3,
+          "allowed_roles": [
+            "admin"
+          ],
+          "content": "M&A Acquisition Memo StreamLog Observability (Vertex Cloud Platforms - Executive). Confidential term sheet values StreamLog at 52 million USD to integrate eBPF distributed tracing into VertexMesh. This policy and operational record applies specifically to Vertex Cloud Platforms (distributed cloud and DevOps infrastructure) and its VertexMesh Control Plane platform. Access classification is Level 3 (admin minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "CISO Red-Team Lateral Movement Report",
+          "category": "security",
+          "access_level": 3,
+          "allowed_roles": [
+            "admin"
+          ],
+          "content": "CISO Red-Team Lateral Movement Report (Vertex Cloud Platforms - Security). Adversarial simulation tested pod-to-pod isolation; network policies blocked 100 percent of cross-tenant lateral probes. This policy and operational record applies specifically to Vertex Cloud Platforms (distributed cloud and DevOps infrastructure) and its VertexMesh Control Plane platform. Access classification is Level 3 (admin minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Treasury Cash Investment and Credit Facility",
+          "category": "finance",
+          "access_level": 3,
+          "allowed_roles": [
+            "admin"
+          ],
+          "content": "Treasury Cash Investment and Credit Facility (Vertex Cloud Platforms - Finance). CFO finalized a 40 million USD revolving credit facility at SOFR + 210 bps for data-center hardware expansion. This policy and operational record applies specifically to Vertex Cloud Platforms (distributed cloud and DevOps infrastructure) and its VertexMesh Control Plane platform. Access classification is Level 3 (admin minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        },
+        {
+          "title": "Executive Crisis Communication Playbook",
+          "category": "executive",
+          "access_level": 3,
+          "allowed_roles": [
+            "admin"
+          ],
+          "content": "Executive Crisis Communication Playbook (Vertex Cloud Platforms - Executive). Pre-approved legal and customer disclosure templates govern Tier-0 security incidents and multi-region availability events. This policy and operational record applies specifically to Vertex Cloud Platforms (distributed cloud and DevOps infrastructure) and its VertexMesh Control Plane platform. Access classification is Level 3 (admin minimum clearance), enforced via PostgreSQL Row-Level Security and 3-level RBAC retrieval filters."
+        }
+      ]
+    }
+  ]
+}
